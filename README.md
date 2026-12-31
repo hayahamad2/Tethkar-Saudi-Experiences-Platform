@@ -1,6 +1,10 @@
 
 # Tethkar | تذكار
 
+<p align="center">
+  <img src="tethkar-preview.png" width="100%" alt="Tethkar Website Preview">
+</p>
+
 **Discover Saudi Arabia through authentic cultural and tourism experiences.**
 
 [Live Demo](https://falhebshi.github.io/Web312-Project/)
